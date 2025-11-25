@@ -1,5 +1,3 @@
-index.html
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -106,5 +104,3 @@ index.html
 
 </body>
 </html>
-
-
